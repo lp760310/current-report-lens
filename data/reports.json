@@ -1,0 +1,491 @@
+{
+  "generatedAt": "2026-05-28",
+  "notes": "Seed data is a traceable MVP dataset. Figures are rounded to billions in each company's reporting currency. Pop Mart 2025H2 is derived from FY2025 minus 1H2025. Disney half-year values are fiscal-year half-year aggregates where available or rounded from quarterly/annual filings.",
+  "companies": [
+    {
+      "ticker": "9992.HK",
+      "name": "Pop Mart International Group Limited",
+      "shortName": "泡泡玛特",
+      "currency": "CNY",
+      "unit": "十亿人民币",
+      "riskScore": 72,
+      "riskWatch": "重点看单一 IP 依赖、海外门店扩张质量、库存周转和授权/自有 IP 收入结构。",
+      "aiThesis": "收入曲线在 2024-2025 年显著陡峭化，海外收入和头部 IP 的爆发强化了增长确定性，也提高了对少数爆款的依赖。",
+      "reports": [
+        {
+          "period": "2021H1",
+          "revenue": 1.773,
+          "profit": 0.359,
+          "profitMargin": 20.3,
+          "status": "reported",
+          "statusLabel": "已披露",
+          "notes": "上市后早期高增长期，盲盒与自有 IP 拉动收入。",
+          "sources": [
+            {
+              "label": "HKEX/公司公告",
+              "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2021/0827/2021082700515.pdf"
+            }
+          ]
+        },
+        {
+          "period": "2021H2",
+          "revenue": 2.718,
+          "profit": 0.495,
+          "profitMargin": 18.2,
+          "status": "derived",
+          "statusLabel": "年度拆分",
+          "notes": "由 2021 年度与 2021H1 粗略拆分；适合趋势展示，正式分析需回填原始表格。",
+          "sources": [
+            {
+              "label": "2021 年报",
+              "url": "https://www.popmart.com/us/investor-relations"
+            }
+          ]
+        },
+        {
+          "period": "2022H1",
+          "revenue": 2.359,
+          "profit": 0.333,
+          "profitMargin": 14.1,
+          "status": "reported",
+          "statusLabel": "已披露",
+          "notes": "疫情和渠道扰动下增速放缓，利润率承压。",
+          "sources": [
+            {
+              "label": "2022 中报",
+              "url": "https://www.popmart.com/us/investor-relations"
+            }
+          ]
+        },
+        {
+          "period": "2022H2",
+          "revenue": 2.258,
+          "profit": 0.143,
+          "profitMargin": 6.3,
+          "status": "derived",
+          "statusLabel": "年度拆分",
+          "notes": "由 2022 年度与 2022H1 拆分，反映库存、费用与消费环境压力。",
+          "sources": [
+            {
+              "label": "2022 年报",
+              "url": "https://www.popmart.com/us/investor-relations"
+            }
+          ]
+        },
+        {
+          "period": "2023H1",
+          "revenue": 2.814,
+          "profit": 0.477,
+          "profitMargin": 16.9,
+          "status": "reported",
+          "statusLabel": "已披露",
+          "notes": "收入恢复，海外和线上渠道贡献提升。",
+          "sources": [
+            {
+              "label": "2023 中报",
+              "url": "https://www.popmart.com/us/investor-relations"
+            }
+          ]
+        },
+        {
+          "period": "2023H2",
+          "revenue": 3.487,
+          "profit": 0.605,
+          "profitMargin": 17.4,
+          "status": "derived",
+          "statusLabel": "年度拆分",
+          "notes": "由 2023 年度与 2023H1 拆分，IP 矩阵恢复动能。",
+          "sources": [
+            {
+              "label": "2023 年报",
+              "url": "https://www.popmart.com/us/investor-relations"
+            }
+          ]
+        },
+        {
+          "period": "2024H1",
+          "revenue": 4.558,
+          "profit": 1.018,
+          "profitMargin": 22.3,
+          "status": "reported",
+          "statusLabel": "已披露",
+          "notes": "THE MONSTERS、海外门店和线上渠道成为核心驱动。",
+          "sources": [
+            {
+              "label": "HKEX 2024 中期业绩",
+              "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0820/2024082000564.pdf"
+            }
+          ]
+        },
+        {
+          "period": "2024H2",
+          "revenue": 8.482,
+          "profit": 2.082,
+          "profitMargin": 24.5,
+          "status": "derived",
+          "statusLabel": "年度拆分",
+          "notes": "由 2024 年度与 2024H1 拆分；全年收入约 130.4 亿元，调整净利约 34 亿元。",
+          "sources": [
+            {
+              "label": "PRNewswire 2024 业绩",
+              "url": "https://www.prnewswire.co.uk/news-releases/pop-mart-releases-2024-financials-revenue-surpasses-13-billion-rmb-net-profit-reaches-new-peak-302413005.html"
+            }
+          ]
+        },
+        {
+          "period": "2025H1",
+          "revenue": 13.876,
+          "profit": 4.71,
+          "profitMargin": 33.9,
+          "status": "reported",
+          "statusLabel": "已披露",
+          "notes": "收入同比 204.4%，调整净利同比 362.8%，海外与 Labubu 相关 IP 形成强势放大。",
+          "sources": [
+            {
+              "label": "2025 中期业绩公告",
+              "url": "https://prod-out-res.popmart.com/cms/INTERIM_RESULTS_ANNOUNCEMENT_FOR_THE_SIX_MONTHS_ENDED_30_JUNE_2025_c6a7290528.pdf"
+            },
+            {
+              "label": "FinancialReports.eu",
+              "url": "https://financialreports.eu/filings/pop-mart-international-group-limited/interim-quarterly-report/2025/32817008/"
+            }
+          ]
+        },
+        {
+          "period": "2025H2",
+          "revenue": 23.244,
+          "profit": 8.37,
+          "profitMargin": 36.0,
+          "status": "derived",
+          "statusLabel": "年度拆分",
+          "notes": "由 FY2025 约 371.2 亿元收入、130.8 亿元调整净利减去 2025H1 得出。",
+          "sources": [
+            {
+              "label": "AP 2025 年报报道",
+              "url": "https://apnews.com/article/0b0cfc1a1bde2ea5502a0e6479b8702e"
+            },
+            {
+              "label": "Guangming Online",
+              "url": "https://en.gmw.cn/2026-03/27/content_38675346.htm"
+            }
+          ]
+        },
+        {
+          "period": "2026H1",
+          "revenue": 0,
+          "profit": 0,
+          "profitMargin": 0,
+          "status": "pending",
+          "statusLabel": "待披露",
+          "notes": "截至 2026-05-28 尚未进入 2026 中报披露期。",
+          "sources": []
+        }
+      ],
+      "media": [
+        {
+          "source": "AP",
+          "summary": "2025 年报后股价下跌，主流媒体将焦点放在 Labubu 依赖和四季度增长可持续性。",
+          "url": "https://apnews.com/article/0b0cfc1a1bde2ea5502a0e6479b8702e"
+        },
+        {
+          "source": "South China Morning Post",
+          "summary": "市场担心收入和盈利高增之后，对单一现象级 IP 的依赖可能压制估值弹性。",
+          "url": "https://www.scmp.com/business/article/3347851/pop-mart-shares-dive-despite-soaring-profit-investors-fear-labubu-dependence"
+        },
+        {
+          "source": "China Tech Signals",
+          "summary": "自媒体分析更强调海外渠道、欧洲消费者和创始人治理带来的第二增长曲线。",
+          "url": "https://www.chinatechsignals.com/news/pop-mart-2025-results-european-consumer-founders"
+        }
+      ],
+      "attachments": [
+        {
+          "title": "2025 中期报告（中文）",
+          "url": "https://prod-out-res.popmart.com/cms/INTERIM_REPORT_2025_569e88db3c.pdf",
+          "note": "可作为附件打开或下载；线上部署时建议缓存到对象存储，避免远程链接失效。"
+        },
+        {
+          "title": "2025 年度业绩公告（中文）",
+          "url": "https://prod-out-res.popmart.com/cms/ANNUAL_RESULTS_ANNOUNCEMENT_FOR_THE_YEAR_ENDED_31_DECEMBER_2025_AND_CHANGE_IN_USE_OF_PROCEEDS_d210fe53f0.pdf",
+          "note": "公开披露文件包含中文内容，可用于抽取年度核心表格。"
+        },
+        {
+          "title": "2023 年报（中文/双语）",
+          "url": "https://prod-out-res.popmart.com/cms/ANNUAL_REPORT_2023_c2e4bab1ae.pdf",
+          "note": "用于回溯 2023 年 POP LAND 开业后的叙述性披露。"
+        }
+      ],
+      "experience": [
+        {
+          "scope": "POP LAND / 主题乐园与 IP 体验",
+          "metric": "公开年报主要披露开业、活动、升级与 IP 体验叙述，未见独立乐园收入分部。",
+          "status": "narrative",
+          "statusLabel": "未单独披露收入",
+          "analysis": "可单列为战略/运营指标，后续建议跟踪客流、票务、园区零售、活动场次、二消转化率；不能直接与迪士尼乐园收入硬比。",
+          "sources": [
+            {
+              "label": "2025 年度业绩公告",
+              "url": "https://prod-out-res.popmart.com/cms/ANNUAL_RESULTS_ANNOUNCEMENT_FOR_THE_YEAR_ENDED_31_DECEMBER_2025_AND_CHANGE_IN_USE_OF_PROCEEDS_d210fe53f0.pdf"
+            },
+            {
+              "label": "FinancialReports.eu",
+              "url": "https://financialreports.eu/filings/pop-mart-international-group-limited/annual-report/2026/33036792/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ticker": "DIS",
+      "name": "The Walt Disney Company",
+      "shortName": "迪士尼",
+      "currency": "USD",
+      "unit": "十亿美元",
+      "riskScore": 58,
+      "riskWatch": "重点看 Experiences 利润率、流媒体盈利持续性、体育版权成本和内容片单周期。",
+      "aiThesis": "业务组合横跨影视、流媒体、体育和体验，收入更稳，但利润质量受内容周期、体育版权成本和乐园客流周期共同影响。",
+      "reports": [
+        {
+          "period": "2021H1",
+          "revenue": 31.178,
+          "profit": 0.939,
+          "profitMargin": 3.0,
+          "status": "reported",
+          "statusLabel": "季度聚合",
+          "notes": "疫情后恢复初期，乐园和线下体验仍受限制。",
+          "sources": [
+            {
+              "label": "Disney SEC filings",
+              "url": "https://www.sec.gov/edgar/browse/?CIK=1744489"
+            }
+          ]
+        },
+        {
+          "period": "2021H2",
+          "revenue": 36.24,
+          "profit": 1.056,
+          "profitMargin": 2.9,
+          "status": "derived",
+          "statusLabel": "年度拆分",
+          "notes": "由 FY2021 年度与上半财年拆分，恢复仍不均衡。",
+          "sources": [
+            {
+              "label": "FY2021 10-K",
+              "url": "https://www.sec.gov/edgar/browse/?CIK=1744489"
+            }
+          ]
+        },
+        {
+          "period": "2022H1",
+          "revenue": 41.068,
+          "profit": 1.574,
+          "profitMargin": 3.8,
+          "status": "reported",
+          "statusLabel": "季度聚合",
+          "notes": "乐园恢复叠加流媒体扩张，收入弹性增强。",
+          "sources": [
+            {
+              "label": "Disney SEC filings",
+              "url": "https://www.sec.gov/edgar/browse/?CIK=1744489"
+            }
+          ]
+        },
+        {
+          "period": "2022H2",
+          "revenue": 41.654,
+          "profit": 1.571,
+          "profitMargin": 3.8,
+          "status": "derived",
+          "statusLabel": "年度拆分",
+          "notes": "FY2022 全年收入约 827 亿美元，利润恢复但流媒体投入重。",
+          "sources": [
+            {
+              "label": "FY2022 10-K",
+              "url": "https://www.sec.gov/edgar/browse/?CIK=1744489"
+            }
+          ]
+        },
+        {
+          "period": "2023H1",
+          "revenue": 45.331,
+          "profit": 2.55,
+          "profitMargin": 5.6,
+          "status": "reported",
+          "statusLabel": "季度聚合",
+          "notes": "体验业务韧性较强，但娱乐与流媒体重组压力仍在。",
+          "sources": [
+            {
+              "label": "Disney SEC filings",
+              "url": "https://www.sec.gov/edgar/browse/?CIK=1744489"
+            }
+          ]
+        },
+        {
+          "period": "2023H2",
+          "revenue": 43.567,
+          "profit": -0.196,
+          "profitMargin": -0.4,
+          "status": "derived",
+          "statusLabel": "年度拆分",
+          "notes": "由 FY2023 年度拆分，重组及减值项目影响利润表现。",
+          "sources": [
+            {
+              "label": "FY2023 10-K",
+              "url": "https://www.sec.gov/edgar/browse/?CIK=1744489"
+            }
+          ]
+        },
+        {
+          "period": "2024H1",
+          "revenue": 46.049,
+          "profit": 3.03,
+          "profitMargin": 6.6,
+          "status": "reported",
+          "statusLabel": "季度聚合",
+          "notes": "成本削减与体验业务带来利润修复，流媒体亏损收窄。",
+          "sources": [
+            {
+              "label": "Disney SEC filings",
+              "url": "https://www.sec.gov/edgar/browse/?CIK=1744489"
+            }
+          ]
+        },
+        {
+          "period": "2024H2",
+          "revenue": 45.312,
+          "profit": 1.942,
+          "profitMargin": 4.3,
+          "status": "derived",
+          "statusLabel": "年度拆分",
+          "notes": "FY2024 年度收入约 913.6 亿美元，全年净利约 49.7 亿美元。",
+          "sources": [
+            {
+              "label": "FY2024 10-K",
+              "url": "https://www.sec.gov/edgar/browse/?CIK=1744489"
+            }
+          ]
+        },
+        {
+          "period": "2025H1",
+          "revenue": 48.31,
+          "profit": 5.829,
+          "profitMargin": 12.1,
+          "status": "reported",
+          "statusLabel": "季度聚合",
+          "notes": "流媒体利润和乐园业务继续改善，利润率明显修复。",
+          "sources": [
+            {
+              "label": "FY2025 Annual Report",
+              "url": "https://investors.thewaltdisneycompany.com/files/doc_financials/2025/ar/2025-Annual-Report.pdf"
+            }
+          ]
+        },
+        {
+          "period": "2025H2",
+          "revenue": 46.09,
+          "profit": 6.571,
+          "profitMargin": 14.3,
+          "status": "derived",
+          "statusLabel": "年度拆分",
+          "notes": "FY2025 全年收入约 944 亿美元，归母净利约 124 亿美元。",
+          "sources": [
+            {
+              "label": "FY2025 Annual Report",
+              "url": "https://investors.thewaltdisneycompany.com/files/doc_financials/2025/ar/2025-Annual-Report.pdf"
+            }
+          ]
+        },
+        {
+          "period": "2026H1",
+          "revenue": 49.86,
+          "profit": 4.649,
+          "profitMargin": 9.3,
+          "status": "reported",
+          "statusLabel": "季度聚合",
+          "notes": "FY2026 Q2 收入 251.7 亿美元，同比约 7%；上半财年归母净利 46.49 亿美元。",
+          "sources": [
+            {
+              "label": "SEC FY2026 Q2",
+              "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000036/fy2026_q2xprxex991.htm"
+            }
+          ]
+        }
+      ],
+      "media": [
+        {
+          "source": "TheWrap",
+          "summary": "FY2026 Q2 收入和利润超预期，市场关注 Josh D'Amaro 上任后对 IP、技术与 AI 的战略表述。",
+          "url": "https://www.thewrap.com/industry-news/business/disney-earnings-q2-2026/"
+        },
+        {
+          "source": "The Motley Fool",
+          "summary": "财报电话会聚焦流媒体收入加速、体验业务创 Q2 纪录，以及体育成本对利润的拖累。",
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/05/06/disney-dis-q2-2026-earnings-transcript/"
+        },
+        {
+          "source": "SEC Filing",
+          "summary": "官方披露显示 FY2026 Q2 总分部营业利润同比增长，归母净利受税项和交易因素影响。",
+          "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000036/fy2026_q2xprxex991.htm"
+        }
+      ],
+      "attachments": [
+        {
+          "title": "FY2025 年报",
+          "url": "https://investors.thewaltdisneycompany.com/files/doc_financials/2025/ar/2025-Annual-Report.pdf",
+          "note": "迪士尼官方年报通常为英文；若需要中文版，建议后端生成中文摘要附件而不是替换官方原文。"
+        },
+        {
+          "title": "FY2026 Q2 业绩公告",
+          "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000036/fy2026_q2xprxex991.htm",
+          "note": "SEC 原始披露，可用于聚合 2026 上半财年数据。"
+        }
+      ],
+      "experience": [
+        {
+          "scope": "Disney Experiences",
+          "metric": "FY2026 Q2 Experiences 收入约 95 亿美元，分部营业利润约 26 亿美元；均为第二财季纪录。",
+          "status": "standalone",
+          "statusLabel": "分部单独披露",
+          "analysis": "可与整体收入、分部营业利润率、客流和消费额一起跟踪，是迪士尼利润稳定器之一。",
+          "sources": [
+            {
+              "label": "TheWrap",
+              "url": "https://www.thewrap.com/industry-news/business/disney-earnings-q2-2026/"
+            },
+            {
+              "label": "Motley Fool Transcript",
+              "url": "https://www.fool.com/earnings/call-transcripts/2026/05/06/disney-dis-q2-2026-earnings-transcript/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learning": [
+    {
+      "term": "收入同比",
+      "explanation": "收入同比是同一半年度与上一年同一半年度相比的增长率，用来排除季节性影响。",
+      "usage": "泡泡玛特这类高增长消费公司要看收入同比是否由同店、海外、新品和渠道共同驱动；迪士尼则要拆看娱乐、体育和体验业务。"
+    },
+    {
+      "term": "净利润率",
+      "explanation": "净利润率等于净利润除以收入，反映每一元收入最终留下多少利润。",
+      "usage": "利润率上升通常意味着规模效应、产品结构改善或费用控制变好，但也要检查是否由一次性税项或会计收益造成。"
+    },
+    {
+      "term": "年度拆分数据",
+      "explanation": "当公司只披露全年和上半年数据时，可以用全年减上半年得到下半年，但这不是公司直接披露的原始半年度表。",
+      "usage": "本页用“拆分估算”标签提示口径风险，正式投资结论应优先使用原始披露或审计表格。"
+    },
+    {
+      "term": "分部收入",
+      "explanation": "分部收入是公司按业务线披露的收入，例如迪士尼 Experiences；它能帮助判断利润来自哪里。",
+      "usage": "泡泡玛特 POP LAND 目前更适合做战略与运营指标观察；迪士尼 Experiences 则可以直接纳入分部收入和分部利润对比。"
+    },
+    {
+      "term": "媒体评价",
+      "explanation": "媒体和自媒体评价不是财务事实本身，而是市场对增长质量、估值和风险的解释。",
+      "usage": "将媒体观点拆成标签，例如“爆款依赖”“海外扩张”“流媒体盈利”“体育成本”，再让 AI 综合财务数据做交叉判断。"
+    }
+  ]
+}

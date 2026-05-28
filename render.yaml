@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: current-report-lens
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_VERSION
+        value: 20
+      - key: AI_MODEL
+        value: gpt-5.4-mini
+      - key: AI_CHAT_MODEL
+        value: gpt-5.4-mini
