@@ -1,3 +1,27 @@
+function extractTextFromOpenAIResponse(payload) {
+  if (typeof payload?.output_text === "string" && payload.output_text.trim()) {
+    return payload.output_text.trim();
+  }
+
+  const parts = [];
+  const output = Array.isArray(payload?.output) ? payload.output : [];
+
+  for (const item of output) {
+    if (typeof item?.text === "string") parts.push(item.text);
+    if (typeof item?.content === "string") parts.push(item.content);
+
+    if (Array.isArray(item?.content)) {
+      for (const content of item.content) {
+        if (typeof content?.text === "string") parts.push(content.text);
+        if (typeof content?.output_text === "string") parts.push(content.output_text);
+        if (typeof content?.content === "string") parts.push(content.content);
+      }
+    }
+  }
+
+  return parts.map((text) => text.trim()).filter(Boolean).join("\n\n");
+}
+
 export default async function handler(request, response) {
   if (request.method !== "POST") {
     response.status(405).json({ error: "Method not allowed" });
@@ -6,6 +30,7 @@ export default async function handler(request, response) {
 
   const apiKey = process.env.OPENAI_API_KEY;
   const model = process.env.AI_MODEL || "gpt-5.4-mini";
+
   if (!apiKey) {
     response.status(501).json({ error: "OPENAI_API_KEY is not configured" });
     return;
@@ -27,6 +52,7 @@ export default async function handler(request, response) {
     body: JSON.stringify({
       model,
       input: prompt,
+      max_output_tokens: 900,
     }),
   });
 
@@ -37,6 +63,10 @@ export default async function handler(request, response) {
   }
 
   const payload = await aiResponse.json();
-  const text = payload.output_text || "AI 未返回可展示文本。";
-  response.status(200).json({ text });
+  const text = extractTextFromOpenAIResponse(payload);
+
+  response.status(200).json({
+    model,
+    text: text || "AI 已返回结果，但当前版本未能解析出文本。请检查 Render Logs。",
+  });
 }
