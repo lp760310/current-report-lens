@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>半年报对比分析 | 泡泡玛特 vs 迪士尼</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="topbar" aria-label="分析控制台">
+        <div>
+          <p class="eyebrow">Current Report Lens</p>
+          <h1>上市公司半年报对比分析</h1>
+        </div>
+        <div class="toolbar">
+          <label>
+            <span>公司 A</span>
+            <select id="company-a"></select>
+          </label>
+          <label>
+            <span>公司 B</span>
+            <select id="company-b"></select>
+          </label>
+          <button id="run-ai" type="button">AI 综合评价</button>
+        </div>
+      </section>
+
+      <section class="status-strip" aria-label="数据状态">
+        <div>
+          <strong id="coverage-title">覆盖期数</strong>
+          <span id="coverage-subtitle">读取中</span>
+        </div>
+        <div>
+          <strong>数据口径</strong>
+          <span>半年口径；年度数据拆为 H1/H2 或由季度聚合</span>
+        </div>
+        <div>
+          <strong>AI 接口</strong>
+          <span id="ai-status">前端启发式，可接 /api/analyze</span>
+        </div>
+      </section>
+
+      <section class="split">
+        <article class="panel chart-panel">
+          <div class="panel-head">
+            <div>
+              <p class="eyebrow">Financials</p>
+              <h2>收入与利润趋势</h2>
+            </div>
+            <div class="segmented" role="group" aria-label="指标切换">
+              <button class="metric-tab active" data-metric="revenue">收入</button>
+              <button class="metric-tab" data-metric="profit">净利润</button>
+              <button class="metric-tab" data-metric="margin">利润率</button>
+              <button class="metric-tab" data-metric="revenueYoY">收入同比</button>
+              <button class="metric-tab" data-metric="profitYoY">利润同比</button>
+              <button class="metric-tab" data-metric="marginDelta">利润率变化</button>
+            </div>
+          </div>
+          <div id="chart" class="chart" aria-label="趋势图"></div>
+          <div id="chart-insights" class="chart-insights"></div>
+        </article>
+
+        <article class="panel score-panel">
+          <div class="panel-head">
+            <div>
+              <p class="eyebrow">AI View</p>
+              <h2>综合评价</h2>
+            </div>
+          </div>
+          <div id="ai-output" class="ai-output">
+            选择公司后可生成综合评价。当前版本会优先尝试调用后端 AI 接口，失败时使用本地规则分析。
+          </div>
+        </article>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head">
+          <div>
+            <p class="eyebrow">Profit Quality</p>
+            <h2>利润对比指标分析</h2>
+          </div>
+        </div>
+        <div id="metric-cards" class="metric-cards"></div>
+      </section>
+
+      <section class="grid-two">
+        <article class="panel">
+          <div class="panel-head">
+            <div>
+              <p class="eyebrow">Timeline</p>
+              <h2>半年度财报明细</h2>
+            </div>
+          </div>
+          <div id="report-table" class="table-wrap"></div>
+        </article>
+
+        <article class="panel">
+          <div class="panel-head">
+            <div>
+              <p class="eyebrow">Narrative</p>
+              <h2>媒体与市场评价</h2>
+            </div>
+          </div>
+          <div id="media-list" class="media-list"></div>
+        </article>
+      </section>
+
+      <section class="grid-two">
+        <article class="panel">
+          <div class="panel-head">
+            <div>
+              <p class="eyebrow">Attachments</p>
+              <h2>中文版财报附件</h2>
+            </div>
+          </div>
+          <div id="attachment-list" class="attachment-list"></div>
+        </article>
+
+        <article class="panel">
+          <div class="panel-head">
+            <div>
+              <p class="eyebrow">Park & Experience</p>
+              <h2>乐园与体验业务单列</h2>
+            </div>
+          </div>
+          <div id="experience-table" class="table-wrap"></div>
+        </article>
+      </section>
+
+      <section class="panel intake">
+        <div class="panel-head">
+          <div>
+            <p class="eyebrow">Reserved Interface</p>
+            <h2>新增半年报输入</h2>
+          </div>
+        </div>
+        <form id="intake-form">
+          <label>
+            <span>公司代码</span>
+            <input name="ticker" placeholder="9992.HK 或 DIS" required />
+          </label>
+          <label>
+            <span>期间</span>
+            <input name="period" placeholder="2026H1" required />
+          </label>
+          <label>
+            <span>收入</span>
+            <input name="revenue" type="number" step="0.001" placeholder="单位按公司默认币种/十亿" required />
+          </label>
+          <label>
+            <span>净利润</span>
+            <input name="profit" type="number" step="0.001" placeholder="单位按公司默认币种/十亿" required />
+          </label>
+          <label class="wide">
+            <span>要点</span>
+            <textarea name="notes" rows="3" placeholder="例如：海外收入占比、IP 表现、流媒体利润、乐园客流等"></textarea>
+          </label>
+          <button type="submit">加入当前分析</button>
+        </form>
+      </section>
+
+      <section class="panel learning">
+        <div class="panel-head">
+          <div>
+            <p class="eyebrow">Learning Bar</p>
+            <h2>财报数据学习栏与 AI 问答</h2>
+          </div>
+        </div>
+        <div class="learning-grid">
+          <div id="learning-list" class="learning-list"></div>
+          <article class="chat-box" aria-label="AI 财报问答">
+            <div id="chat-messages" class="chat-messages">
+              <div class="chat-message assistant">你好，我可以结合本页财报数据、媒体摘要和学习栏概念，回答泡泡玛特与迪士尼的对比问题。</div>
+            </div>
+            <form id="chat-form" class="chat-form">
+              <textarea id="chat-input" rows="3" placeholder="例如：泡泡玛特利润率为什么上升这么快？迪士尼 Experiences 和 POP LAND 能直接比较吗？"></textarea>
+              <button type="submit">发送</button>
+            </form>
+            <p class="chat-note" id="chat-status">接入 /api/chat；配置 OPENAI_API_KEY 后调用 GPT。</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <script src="./app.js" type="module"></script>
+  </body>
+</html>

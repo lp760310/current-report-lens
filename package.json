@@ -1,0 +1,10 @@
+{
+  "name": "current-report-lens",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "python3 -m http.server 8080",
+    "check": "node --check app.js && node --check api/analyze.js && node --check api/chat.js"
+  }
+}
